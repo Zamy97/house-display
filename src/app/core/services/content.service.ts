@@ -18,6 +18,9 @@ export type DuaItem = {
 export type HadithItem = {
   text?: string;
   textBn?: string;
+  /** Short teaching extract that ends on a complete sentence. */
+  summary?: string;
+  summaryBn?: string;
   arabic?: string;
   reference?: string;
   narrator?: string;

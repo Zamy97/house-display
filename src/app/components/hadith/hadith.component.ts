@@ -13,9 +13,11 @@ import { ContentService, HadithItem } from '../../core/services/content.service'
             <span class="ref">{{ h.reference }}</span>
           }
         </h2>
-        <div class="text">{{ h.text }}</div>
-        @if (h.textBn) {
-          <div class="bangla">{{ h.textBn }}</div>
+        @if (h.summary || h.text) {
+          <div class="text">{{ h.summary || h.text }}</div>
+        }
+        @if (h.summaryBn || h.textBn) {
+          <div class="bangla">{{ h.summaryBn || h.textBn }}</div>
         }
       }
     </section>
